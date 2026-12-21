@@ -1,0 +1,6 @@
+{
+  "name": "Pasqual Landscaping",
+  "description": "Pasqual Landscaping — Knoxville, TN & Farragut residential and commercial landscaping, lawn care, mowing, mulching, and retaining walls. Call 865-287-6570 for a free estimate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
