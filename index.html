@@ -104,6 +104,7 @@
       :root {
         --green: #17572a;
         --acc: #e5b83b;
+        --nav-gold: #f5b800;
         --action: #e5b83b;
         --action-ink: #0a0a0a;
 
@@ -283,14 +284,16 @@
         letter-spacing: 0;
         line-height: 1;
         white-space: nowrap;
-        transition: border-color 150ms ease, color 150ms ease;
+        cursor: pointer;
+        transition: border-color 150ms ease, color 150ms ease, filter 150ms ease;
         box-shadow: none;
       }
 
       .alz-call-pill:hover,
       .alz-call-pill:focus-visible {
-        border-color: var(--acc);
-        color: var(--acc);
+        border-color: var(--nav-gold);
+        color: var(--nav-gold);
+        filter: brightness(1.1);
         outline: none;
       }
 
@@ -1158,47 +1161,29 @@
         align-items: center;
         justify-content: center;
         text-align: center;
-        gap: calc(3 * var(--px));
         padding: 0 calc(8 * var(--px));
-      }
-
-      .alz-slide-kicker {
-        font-size: calc(10 * var(--px));
-        font-weight: 500;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        color: #9b9b9b;
-        line-height: 1;
-      }
-
-      .alz-slide-name {
-        font-size: calc(18 * var(--px));
-        font-weight: 700;
-        color: #ffffff;
-        line-height: 1.1;
       }
 
       .alz-dots {
         display: flex;
         align-items: center;
         justify-content: center;
-        gap: calc(6 * var(--px));
-        margin-top: calc(2 * var(--px));
+        gap: calc(8 * var(--px));
       }
 
       .alz-dot {
-        width: calc(7 * var(--px));
-        height: calc(7 * var(--px));
-        border-radius: calc(4 * var(--px));
+        width: calc(9 * var(--px));
+        height: calc(9 * var(--px));
+        border-radius: 999px;
         border: 0;
         padding: 0;
-        background: #555555;
+        background: #7a7a7a;
         cursor: pointer;
         transition: width 180ms ease, background 180ms ease;
       }
 
       .alz-dot.is-active {
-        width: calc(20 * var(--px));
+        width: calc(24 * var(--px));
         background: var(--acc);
       }
 
@@ -1210,22 +1195,17 @@
         font-size: 14px;
       }
 
-      html.alz-ph .alz-slide-kicker {
-        font-size: 12px;
-      }
-
-      html.alz-ph .alz-slide-name {
-        font-size: 15.5px;
-        font-weight: 700;
+      html.alz-ph .alz-dots {
+        gap: 8px;
       }
 
       html.alz-ph .alz-dot {
-        width: 8.5px;
-        height: 8.5px;
+        width: 9px;
+        height: 9px;
       }
 
       html.alz-ph .alz-dot.is-active {
-        width: 22px;
+        width: 24px;
       }
 
       /* =====================================================================
@@ -1344,6 +1324,279 @@
       }
 
       /* =====================================================================
+         MOBILE & TABLET ONLY: UNIFIED TWO-ROW NAVIGATION (ALL 4 PAGES)
+         Leaves Desktop completely untouched and keeps Home hero intact.
+         ===================================================================== */
+      .alz-mt-sbar {
+        display: none;
+      }
+
+      html.alz-m .alz-sbar-desktop,
+      html.alz-tab .alz-sbar-desktop {
+        display: none;
+      }
+
+      html.alz-m .alz-mt-sbar,
+      html.alz-tab .alz-mt-sbar {
+        display: block;
+        flex: 0 0 auto;
+        width: 100%;
+        background: var(--sbar);
+        padding: 7px 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      html.alz-tab .alz-mt-sbar {
+        padding: 9px 18px;
+      }
+
+      .alz-mt-sbar-inner {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .alz-mt-pill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-width: 102px;
+        height: 36px;
+        padding: 0 14px;
+        border-radius: 999px;
+        background: #000000;
+        border: 1.5px solid #ffffff;
+        color: #ffffff;
+        font-family: 'Roboto', sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background 150ms ease, border-color 150ms ease, color 150ms ease, filter 150ms ease;
+      }
+
+      html.alz-tab .alz-mt-pill {
+        min-width: 118px;
+        height: 40px;
+        padding: 0 18px;
+        font-size: 15px;
+        gap: 7px;
+      }
+
+      .alz-mt-pill svg {
+        width: 15px;
+        height: 15px;
+        flex: 0 0 auto;
+      }
+
+      html.alz-tab .alz-mt-pill svg {
+        width: 16px;
+        height: 16px;
+      }
+
+      .alz-mt-pill.is-active {
+        background: var(--nav-gold);
+        border-color: var(--nav-gold);
+        color: #000000;
+      }
+
+      @media (hover: hover) {
+        .alz-mt-pill:hover {
+          background: #1a1a1a;
+          border-color: var(--nav-gold);
+          filter: brightness(1.08);
+        }
+
+        .alz-mt-pill.is-active:hover {
+          background: var(--nav-gold);
+          border-color: var(--nav-gold);
+          color: #000000;
+          filter: brightness(1.08);
+        }
+      }
+
+      .alz-mt-pill:focus-visible {
+        outline: 2px solid var(--nav-gold);
+        outline-offset: 2px;
+      }
+
+      .alz-mt-dots {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+      }
+
+      html.alz-tab .alz-mt-dots {
+        gap: 9px;
+      }
+
+      .alz-mt-dot {
+        width: 9px;
+        height: 9px;
+        border-radius: 999px;
+        border: 0;
+        padding: 0;
+        background: #7a7a7a;
+        cursor: pointer;
+        transition: width 180ms ease, background 180ms ease, filter 150ms ease, transform 150ms ease;
+      }
+
+      html.alz-tab .alz-mt-dot {
+        width: 10px;
+        height: 10px;
+      }
+
+      .alz-mt-dot.is-active {
+        width: 24px;
+        background: var(--nav-gold);
+      }
+
+      html.alz-tab .alz-mt-dot.is-active {
+        width: 28px;
+      }
+
+      @media (hover: hover) {
+        .alz-mt-dot:hover {
+          background: #b8b8b8;
+          transform: scale(1.12);
+        }
+
+        .alz-mt-dot.is-active:hover {
+          background: var(--nav-gold);
+          filter: brightness(1.08);
+          transform: none;
+        }
+      }
+
+      .alz-mt-dot:focus-visible {
+        outline: 2px solid var(--nav-gold);
+        outline-offset: 2px;
+      }
+
+      /* Mobile & Tablet Bottom Navigation Row: 2-column Home | Services with exact #F5B800 active states */
+      html.alz-m .alz-nav-inner,
+      html.alz-tab .alz-nav-inner {
+        max-width: 100%;
+        padding: 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: clamp(68px, 8.6dvh, 78px);
+      }
+
+      html.alz-tab .alz-nav-inner {
+        height: 82px;
+      }
+
+      html.alz-m .alz-nav-btn,
+      html.alz-tab .alz-nav-btn {
+        width: 100%;
+        min-width: 0;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 500;
+        color: #ffffff;
+        transition: color 150ms ease, filter 150ms ease;
+      }
+
+      html.alz-tab .alz-nav-btn {
+        font-size: 15px;
+        gap: 6px;
+      }
+
+      html.alz-m .alz-nav-circle,
+      html.alz-tab .alz-nav-circle {
+        width: 38px;
+        height: 38px;
+        background: #000000;
+        border: 1.8px solid #ffffff;
+        color: #ffffff;
+        transition: background 150ms ease, border-color 150ms ease, color 150ms ease, filter 150ms ease;
+      }
+
+      html.alz-tab .alz-nav-circle {
+        width: 44px;
+        height: 44px;
+      }
+
+      html.alz-m .alz-nav-circle svg {
+        width: 19px;
+        height: 19px;
+      }
+
+      html.alz-tab .alz-nav-circle svg {
+        width: 21px;
+        height: 21px;
+      }
+
+      html.alz-m .alz-nav-btn.is-active,
+      html.alz-tab .alz-nav-btn.is-active {
+        color: var(--nav-gold);
+      }
+
+      html.alz-m .alz-nav-btn.is-active .alz-nav-circle,
+      html.alz-tab .alz-nav-btn.is-active .alz-nav-circle {
+        background: var(--nav-gold);
+        border-color: var(--nav-gold);
+        color: #000000;
+      }
+
+      @media (hover: hover) {
+        html.alz-m .alz-nav-btn:hover,
+        html.alz-tab .alz-nav-btn:hover {
+          color: var(--nav-gold);
+          filter: brightness(1.08);
+        }
+
+        html.alz-m .alz-nav-btn:hover .alz-nav-circle,
+        html.alz-tab .alz-nav-btn:hover .alz-nav-circle {
+          background: #000000;
+          border-color: var(--nav-gold);
+          color: #ffffff;
+        }
+
+        html.alz-m .alz-nav-btn.is-active:hover .alz-nav-circle,
+        html.alz-tab .alz-nav-btn.is-active:hover .alz-nav-circle {
+          background: var(--nav-gold);
+          border-color: var(--nav-gold);
+          color: #000000;
+          filter: brightness(1.08);
+        }
+      }
+
+      html.alz-m .alz-nav-btn:active,
+      html.alz-tab .alz-nav-btn:active {
+        filter: brightness(1.08);
+      }
+
+      html.alz-m .alz-nav-btn:not(.is-active):active .alz-nav-circle,
+      html.alz-tab .alz-nav-btn:not(.is-active):active .alz-nav-circle {
+        background: #000000;
+        border-color: var(--nav-gold);
+        color: #ffffff;
+      }
+
+      html.alz-m .alz-nav-btn.is-active:active .alz-nav-circle,
+      html.alz-tab .alz-nav-btn.is-active:active .alz-nav-circle,
+      html.alz-m .alz-nav-btn.is-active:focus-visible .alz-nav-circle,
+      html.alz-tab .alz-nav-btn.is-active:focus-visible .alz-nav-circle {
+        background: var(--nav-gold);
+        border-color: var(--nav-gold);
+        color: #000000;
+      }
+
+      html.alz-m .alz-nav-btn:not(.is-active):focus-visible .alz-nav-circle,
+      html.alz-tab .alz-nav-btn:not(.is-active):focus-visible .alz-nav-circle {
+        background: #000000;
+        border-color: var(--nav-gold);
+        color: #ffffff;
+      }
+
+      /* =====================================================================
          COMPACT WHITE DIRECTORY FOOTER (NO SAFE-AREA BLOAT)
          ===================================================================== */
       .alz-footer {
@@ -1380,6 +1633,16 @@
       .alz-footer-link:focus-visible {
         opacity: 0.72;
         outline: none;
+      }
+
+      .alz-footer-link.is-disabled {
+        cursor: default;
+        pointer-events: none;
+      }
+
+      .alz-footer-link.is-disabled:hover,
+      .alz-footer-link.is-disabled:focus-visible {
+        opacity: 1;
       }
 
       .alz-footer-arrow {
@@ -1564,6 +1827,43 @@
             </a>
           </div>
 
+          <!-- Mobile & Tablet Unified Top Navigation Row (Front / Home) -->
+          <div class="alz-sbar alz-mt-sbar" aria-label="Page Navigation">
+            <div class="alz-mt-sbar-inner">
+              <div class="alz-pill-slot-left">
+                <button type="button" class="alz-mt-pill js-mt-gallery">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <circle cx="8.5" cy="9.5" r="1.5" fill="currentColor" stroke="none" />
+                    <path d="M21 15l-4.5-4.5a1.5 1.5 0 0 0-2.1 0L7 18" />
+                  </svg>
+                  <span>Gallery</span>
+                </button>
+              </div>
+
+              <div class="alz-slide-center">
+                <div class="alz-mt-dots" role="tablist" aria-label="Choose page">
+                  <button type="button" class="alz-mt-dot is-active js-mt-dot" data-mt-page="0" role="tab" aria-selected="true" aria-label="Page 1: Home"></button>
+                  <button type="button" class="alz-mt-dot js-mt-dot" data-mt-page="1" role="tab" aria-selected="false" aria-label="Page 2: Services"></button>
+                  <button type="button" class="alz-mt-dot js-mt-dot" data-mt-page="2" role="tab" aria-selected="false" aria-label="Page 3: Gallery"></button>
+                  <button type="button" class="alz-mt-dot js-mt-dot" data-mt-page="3" role="tab" aria-selected="false" aria-label="Page 4: Quote"></button>
+                </div>
+              </div>
+
+              <div class="alz-pill-slot-right">
+                <button type="button" class="alz-mt-pill js-mt-quote">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="8" y1="13" x2="16" y2="13" />
+                    <line x1="8" y1="17" x2="13" y2="17" />
+                  </svg>
+                  <span>Quote</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
           <!-- Black Bottom Nav (Front) -->
           <nav class="alz-nav" aria-label="Card Navigation">
             <div class="alz-nav-inner">
@@ -1588,7 +1888,7 @@
 
           <!-- Compact White Directory Footer (Front) -->
           <footer class="alz-footer">
-            <a class="alz-footer-link js-directory-link" href="https://knslink.com/?ref=pasqual-landscaping" target="_self">
+            <a class="alz-footer-link js-directory-link is-disabled" aria-disabled="true" tabindex="-1">
               <span>Knoxville Neighborhood Services</span>
               <span class="alz-footer-arrow" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square">
@@ -1678,25 +1978,60 @@
             </a>
           </div>
 
-          <!-- Slide Switcher (#111111) with Locked Exact Cyclic Pill Labels -->
-          <div class="alz-sbar" aria-label="Slide Switcher">
+          <!-- Slide Switcher (#111111) -- Desktop Only -->
+          <div class="alz-sbar alz-sbar-desktop" aria-label="Slide Switcher">
             <div class="alz-sbar-inner">
               <div class="alz-pill-slot-left">
                 <button type="button" class="alz-switch-pill" id="prevSlideBtn">&lsaquo; Quote</button>
               </div>
 
               <div class="alz-slide-center">
-                <div class="alz-slide-kicker" id="slideKicker">SLIDE 1 OF 3</div>
-                <div class="alz-slide-name" id="slideTitle">Services</div>
                 <div class="alz-dots" role="tablist" aria-label="Choose slide">
-                  <button type="button" class="alz-dot is-active" data-dot="0" aria-label="Slide 1: Services"></button>
-                  <button type="button" class="alz-dot" data-dot="1" aria-label="Slide 2: Gallery"></button>
-                  <button type="button" class="alz-dot" data-dot="2" aria-label="Slide 3: Quote"></button>
+                  <button type="button" class="alz-dot is-active" data-dot="0" role="tab" aria-selected="true" aria-label="Slide 1: Services"></button>
+                  <button type="button" class="alz-dot" data-dot="1" role="tab" aria-selected="false" aria-label="Slide 2: Gallery"></button>
+                  <button type="button" class="alz-dot" data-dot="2" role="tab" aria-selected="false" aria-label="Slide 3: Quote"></button>
                 </div>
               </div>
 
               <div class="alz-pill-slot-right">
                 <button type="button" class="alz-switch-pill" id="nextSlideBtn">Gallery &rsaquo;</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile & Tablet Unified Top Navigation Row (Back: Services, Gallery, Quote) -->
+          <div class="alz-sbar alz-mt-sbar" aria-label="Page Navigation">
+            <div class="alz-mt-sbar-inner">
+              <div class="alz-pill-slot-left">
+                <button type="button" class="alz-mt-pill js-mt-gallery">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <circle cx="8.5" cy="9.5" r="1.5" fill="currentColor" stroke="none" />
+                    <path d="M21 15l-4.5-4.5a1.5 1.5 0 0 0-2.1 0L7 18" />
+                  </svg>
+                  <span>Gallery</span>
+                </button>
+              </div>
+
+              <div class="alz-slide-center">
+                <div class="alz-mt-dots" role="tablist" aria-label="Choose page">
+                  <button type="button" class="alz-mt-dot js-mt-dot" data-mt-page="0" role="tab" aria-selected="false" aria-label="Page 1: Home"></button>
+                  <button type="button" class="alz-mt-dot is-active js-mt-dot" data-mt-page="1" role="tab" aria-selected="true" aria-label="Page 2: Services"></button>
+                  <button type="button" class="alz-mt-dot js-mt-dot" data-mt-page="2" role="tab" aria-selected="false" aria-label="Page 3: Gallery"></button>
+                  <button type="button" class="alz-mt-dot js-mt-dot" data-mt-page="3" role="tab" aria-selected="false" aria-label="Page 4: Quote"></button>
+                </div>
+              </div>
+
+              <div class="alz-pill-slot-right">
+                <button type="button" class="alz-mt-pill js-mt-quote">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="8" y1="13" x2="16" y2="13" />
+                    <line x1="8" y1="17" x2="13" y2="17" />
+                  </svg>
+                  <span>Quote</span>
+                </button>
               </div>
             </div>
           </div>
@@ -1725,7 +2060,7 @@
 
           <!-- Compact White Directory Footer (Back) -->
           <footer class="alz-footer">
-            <a class="alz-footer-link js-directory-link" href="https://knslink.com/?ref=pasqual-landscaping" target="_self">
+            <a class="alz-footer-link js-directory-link is-disabled" aria-disabled="true" tabindex="-1">
               <span>Knoxville Neighborhood Services</span>
               <span class="alz-footer-arrow" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="square">
@@ -1893,7 +2228,8 @@
           ],
 
           socialUrl: '',
-          directoryUrl: 'https://knslink.com/?ref=pasqual-landscaping'
+          directoryUrl: 'https://knslink.com/?ref=pasqual-landscaping',
+          directoryLinkEnabled: false
         };
 
         /* ===================================================================
@@ -1947,7 +2283,22 @@
           el.textContent = CLIENT_CONFIG.businessName;
         });
         document.querySelectorAll('.js-directory-link').forEach(function (el) {
-          el.setAttribute('href', CLIENT_CONFIG.directoryUrl);
+          if (CLIENT_CONFIG.directoryLinkEnabled && CLIENT_CONFIG.directoryUrl) {
+            el.setAttribute('href', CLIENT_CONFIG.directoryUrl);
+            el.setAttribute('target', '_self');
+            el.classList.remove('is-disabled');
+            el.removeAttribute('aria-disabled');
+            el.removeAttribute('tabindex');
+          } else {
+            el.removeAttribute('href');
+            el.removeAttribute('target');
+            el.classList.add('is-disabled');
+            el.setAttribute('aria-disabled', 'true');
+            el.setAttribute('tabindex', '-1');
+            el.addEventListener('click', function (ev) {
+              ev.preventDefault();
+            });
+          }
         });
 
         /* ===================================================================
@@ -2412,8 +2763,6 @@
         ];
         var prevSlideBtn = document.getElementById('prevSlideBtn');
         var nextSlideBtn = document.getElementById('nextSlideBtn');
-        var slideKicker = document.getElementById('slideKicker');
-        var slideTitle = document.getElementById('slideTitle');
         var dotBtns = document.querySelectorAll('.alz-dot');
 
         var currentSlide = 0;
@@ -2436,11 +2785,11 @@
           var meta = SLIDES_META[currentSlide];
           prevSlideBtn.textContent = meta.prevLabel;
           nextSlideBtn.textContent = meta.nextLabel;
-          slideKicker.textContent = meta.kicker;
-          slideTitle.textContent = meta.title;
 
           dotBtns.forEach(function (btn, idx) {
-            btn.classList.toggle('is-active', idx === currentSlide);
+            var isActive = idx === currentSlide;
+            btn.classList.toggle('is-active', isActive);
+            btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
           });
 
           if (currentSlide === 1) {
@@ -2448,6 +2797,7 @@
               syncThumbBarAlignment(galleryIndex);
             });
           }
+          syncUnifiedNavStates();
           fitAndroidHeaderTitles();
         }
 
@@ -2466,7 +2816,6 @@
 
         /* ===================================================================
            3D CARD FLIP (2500px perspective, +/-90deg, 220ms half-turn)
-           Triggers ONLY from Bottom Nav Home & Services buttons!
            =================================================================== */
         var alzCard = document.getElementById('alzCard');
         var frontFace = document.getElementById('frontFace');
@@ -2474,16 +2823,68 @@
         var isBackVisible = false;
         var isFlipping = false;
 
+        var mtGalleryBtns = document.querySelectorAll('.js-mt-gallery');
+        var mtQuoteBtns = document.querySelectorAll('.js-mt-quote');
+        var mtDotBtns = document.querySelectorAll('.js-mt-dot');
+        var frontHomeBtn = frontFace.querySelector('.js-nav-home');
+        var frontServicesBtn = frontFace.querySelector('.js-nav-services');
+        var backHomeBtn = backFace.querySelector('.js-nav-home');
+        var backServicesBtn = backFace.querySelector('.js-nav-services');
+
+        function setBtnActive(btn, active) {
+          if (!btn) return;
+          btn.classList.toggle('is-active', active);
+          if (active) {
+            btn.setAttribute('aria-current', 'page');
+          } else {
+            btn.removeAttribute('aria-current');
+          }
+        }
+
+        function syncUnifiedNavStates() {
+          var activePage = !isBackVisible ? 0 : currentSlide + 1;
+          var isMT = isMobileLayout() || isTabletLayout();
+
+          mtDotBtns.forEach(function (dot) {
+            var dotPage = parseInt(dot.getAttribute('data-mt-page'), 10);
+            var isActive = dotPage === activePage;
+            dot.classList.toggle('is-active', isActive);
+            dot.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          });
+
+          mtGalleryBtns.forEach(function (btn) {
+            setBtnActive(btn, activePage === 2);
+          });
+          mtQuoteBtns.forEach(function (btn) {
+            setBtnActive(btn, activePage === 3);
+          });
+
+          if (isMT) {
+            setBtnActive(frontHomeBtn, activePage === 0);
+            setBtnActive(frontServicesBtn, false);
+            setBtnActive(backHomeBtn, false);
+            setBtnActive(backServicesBtn, activePage === 1);
+          } else {
+            setBtnActive(frontHomeBtn, true);
+            setBtnActive(frontServicesBtn, false);
+            setBtnActive(backHomeBtn, false);
+            setBtnActive(backServicesBtn, true);
+          }
+        }
+
         function flipToFace(showBack, targetSlide) {
           if (isFlipping) return;
 
           if (showBack && isBackVisible) {
             if (typeof targetSlide === 'number' && currentSlide !== targetSlide) {
               goToSlide(targetSlide);
+            } else {
+              syncUnifiedNavStates();
             }
             return;
           }
           if (!showBack && !isBackVisible) {
+            syncUnifiedNavStates();
             return;
           }
 
@@ -2505,6 +2906,7 @@
               frontFace.hidden = false;
               isBackVisible = false;
               syncHomeCardImage();
+              syncUnifiedNavStates();
             }
 
             alzCard.style.transition = 'none';
@@ -2534,6 +2936,29 @@
         document.querySelectorAll('.js-nav-services').forEach(function (btn) {
           btn.addEventListener('click', function () {
             flipToFace(true, 0);
+          });
+        });
+
+        mtGalleryBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            flipToFace(true, 1);
+          });
+        });
+
+        mtQuoteBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            flipToFace(true, 2);
+          });
+        });
+
+        mtDotBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var pageIdx = parseInt(btn.getAttribute('data-mt-page'), 10);
+            if (pageIdx === 0) {
+              flipToFace(false);
+            } else if (pageIdx >= 1 && pageIdx <= 3) {
+              flipToFace(true, pageIdx - 1);
+            }
           });
         });
 
@@ -2578,6 +3003,7 @@
           syncHomeCardImage();
           syncServicesGraphic();
           setGalleryIndex(galleryIndex);
+          syncUnifiedNavStates();
           fitAndroidHeaderTitles();
         }
 
@@ -2598,6 +3024,7 @@
         setGalleryIndex(0);
         initQuoteSlide();
         goToSlide(0);
+        syncUnifiedNavStates();
         fitAndroidHeaderTitles();
       })();
     </script>
