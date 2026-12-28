@@ -1,0 +1,262 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+5 0 obj
+<< /Length 5480 >>
+stream
+0.090 0.341 0.165 rg
+48 664 516 76 re f
+0.961 0.722 0.000 rg
+48 664 516 4 re f
+0.961 0.722 0.000 rg
+BT /F2 20 Tf 1 0 0 1 66.00 710.00 Tm (AI Studio Website Update Prompts) Tj ET
+0.96 0.97 0.96 rg
+BT /F1 9.5 Tf 1 0 0 1 66.00 690.00 Tm (Copy-and-paste prompts for applying our latest header, footer, switcher, and navigation updates to each individual) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 66.00 677.50 Tm (digital business card website.) Tj ET
+0.985 0.972 0.920 rg
+48 589.5 516 58.5 re f
+0.961 0.722 0.000 rg
+48 589.5 3.5 58.5 re f
+0.18 0.18 0.18 rg
+BT /F1 9.5 Tf 1 0 0 1 62.00 630.50 Tm (HOW TO USE THIS GUIDE: Open each individual website in AI Studio. You can either paste the All-in-One Master) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 62.00 617.00 Tm (Prompt below to apply every update at once, or copy the individual prompts on the following pages one by one.) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 62.00 603.50 Tm (Replace bracketed items like [Owner Name] or [Brand Header Colors] with that specific business's details.) Tj ET
+0.090 0.341 0.165 rg
+48 559.5 83.0 15 re f
+0.961 0.722 0.000 rg
+BT /F2 8 Tf 1 0 0 1 55.00 564.00 Tm (RECOMMENDED) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 13 Tf 1 0 0 1 140.95 563.00 Tm (All-in-One Master Prompt \(Applies Every Update at Once\)) Tj ET
+0.84 0.86 0.84 RG 0.8 w
+48 552.5 m 564 552.5 l S
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 531.50 Tm (Master Prompt - Copy & Paste Everything Inside This Box) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 517.50 Tm (Before sending, replace [Owner Name] with the business owner's name \(or business name\) and adjust the header colors if that site) Tj ET
+BT /F3 8.8 Tf 1 0 0 1 48.00 505.50 Tm (uses different brand colors.) Tj ET
+0.965 0.968 0.965 rg
+48 61.5 516 436 re f
+0.78 0.80 0.78 RG 0.75 w
+48 61.5 516 436 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 479.20 Tm (Apply the following updates to this digital business card website across Desktop, Tablet, and Mobile while keeping the) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 466.20 Tm (Desktop layout, Home screen hero graphic, main page content, sticky call pill, and visual appearance of the directory) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 453.20 Tm (footer intact:) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 427.20 Tm (1. Branded Header on Services, Gallery, and Quote Pages \(Desktop, Tablet, Mobile\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 414.20 Tm (- Update the top header bar on the Services, Gallery, and Quote pages so all three match: use this business's primary) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 401.20 Tm (brand background color \(for example, green #17572A\) with gold/accent text \(matching the brand color scheme\). Keep) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 388.20 Tm (the business name text unchanged.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 362.20 Tm (2. Quote Page Subtitle:) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 349.20 Tm (- On the Quote page, replace the subtitle line directly under "Get a Free Quote" with: "Call or text [Owner Name]) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 336.20 Tm (today".) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 310.20 Tm (3. Temporarily Disable the Knoxville Neighborhood Services Footer Link \(All Pages & Platforms\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 297.20 Tm (- Keep the white "Knoxville Neighborhood Services" footer bar looking completely unchanged on all pages \(desktop,) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 284.20 Tm (tablet, and mobile\), but disable the link so clicking or tapping it does not navigate anywhere \(remove the active href, set) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 271.20 Tm (pointer-events: none, cursor: default, and prevent default click navigation\).) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 245.20 Tm (4. Clean Up the Desktop Switcher Bar \(All Pages\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 232.20 Tm (- Remove the "SLIDE 1 OF 3" label and slide title text from the switcher bar, leaving only the centered pagination dots) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 219.20 Tm (\(active gold pill #F5B800 and inactive grey dots\) between the left and right pills.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 193.20 Tm (5. Unified Two-Row Navigation on Mobile & Tablet ONLY \(Do NOT Alter Desktop or Home Hero\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 180.20 Tm (- On Mobile and Tablet only, display a unified two-row navigation bar on all 4 pages \(Home, Services, Gallery, and) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 167.20 Tm (Quote\) directly below the sticky call pill and above the Knoxville Neighborhood Services footer.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 154.20 Tm (- IMPORTANT: Do NOT wrap desktop in a narrow container, do NOT change the desktop Home hero image, and do) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 141.20 Tm (NOT change the original position, horizontal alignment, width, padding, height, or icon circle size of the "Home" and) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 128.20 Tm ("Services" buttons.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 115.20 Tm (- Top Navigation Row \(Mobile & Tablet\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 102.20 Tm (  * Left button: Pill-shaped button labeled "Gallery" with a solid-filled landscape/photo icon on the left \(no < or > arrows\).) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 89.20 Tm (  * Center indicator: 4 clickable pagination dots in exact left-to-right order: 1. Home, 2. Services, 3. Gallery, 4. Quote.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 76.20 Tm (  Active page dot expands into a solid gold pill \(#F5B800\); the other 3 remain small grey dots.) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.5 Tf 1 0 0 1 284.26 28.00 Tm (Page 1 of 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5581 >>
+stream
+0.45 0.48 0.45 rg
+BT /F1 8.5 Tf 1 0 0 1 48.00 762.00 Tm (AI Studio Website Update Prompts  |  Copy & Paste Reference) Tj ET
+0.86 0.88 0.86 RG 0.6 w
+48 756 m 564 756 l S
+0.45 0.48 0.45 rg
+BT /F3 8.5 Tf 1 0 0 1 48.00 727.00 Tm (Master Prompt - Copy & Paste Everything Inside This Box \(continued\)) Tj ET
+0.965 0.968 0.965 rg
+48 440 516 280 re f
+0.78 0.80 0.78 RG 0.75 w
+48 440 516 280 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 701.70 Tm (  * Right button: Pill-shaped button labeled "Quote" with a solid-filled document/estimate icon on the left \(no < or >) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 688.70 Tm (  arrows\).) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 675.70 Tm (  * Pill styling: Inactive = black background \(#000000\), crisp white outline, solid white icon, white text. Active = solid) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 662.70 Tm (  gold fill \(#F5B800\), solid black icon \(#000000\), black text.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 649.70 Tm (- Bottom Navigation Row \(Home & Services\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 636.70 Tm (  * Keep Home \(left\) and Services \(right\) in their exact existing positions and sizing.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 623.70 Tm (  * Inactive = black circle \(#000000\), white outline, solid white icon, white text.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 610.70 Tm (  * Active = solid gold circle \(#F5B800\), solid black icon \(#000000\), gold text \(#F5B800\) underneath.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 597.70 Tm (- Exact Active States \(Mobile & Tablet\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 584.70 Tm (  * Home active: Dot 1 gold + Home circle/text gold; Services, Gallery, Quote inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 571.70 Tm (  * Services active: Dot 2 gold + Services circle/text gold; Home, Gallery, Quote inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 558.70 Tm (  * Gallery active: Dot 3 gold + Gallery pill solid gold with black icon/text; Home, Services, Quote inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 545.70 Tm (  * Quote active: Dot 4 gold + Quote pill solid gold with black icon/text; Home, Services, Gallery inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 519.70 Tm (6. Solid Filled Icons & Unified Gold/Black Highlight Color Scheme Across ALL Platforms \(Desktop, Tablet, Mobile\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 506.70 Tm (- Make the Gallery and Quote pill icons solid-filled silhouettes \(fill="currentColor" with fill-rule="evenodd" cutouts\)) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 493.70 Tm (matching the bold solid style of the Home and Services icons, NOT thin outline strokes, so when highlighted on) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 480.70 Tm (#F5B800 gold every icon is solid black \(#000000\) with crisp cutouts.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 467.70 Tm (- Use the exact same highlighted color scheme \(#F5B800 solid gold background + #000000 solid black icon and text\)) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 454.70 Tm (for all active/highlighted navigation pills, circles, and dots across Desktop, Tablet, and Mobile.) Tj ET
+0.090 0.341 0.165 rg
+48 412 57.3 15 re f
+0.961 0.722 0.000 rg
+BT /F2 8 Tf 1 0 0 1 55.00 416.50 Tm (OPTIONAL) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 13 Tf 1 0 0 1 115.29 415.50 Tm (Individual Step-by-Step Prompts \(Apply One Change at a Time\)) Tj ET
+0.84 0.86 0.84 RG 0.8 w
+48 405 m 564 405 l S
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 384.00 Tm (Prompt 1 - Branded Header on Services, Gallery & Quote Pages) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 370.00 Tm (Swap the colors if a specific business uses a different brand palette.) Tj ET
+0.965 0.968 0.965 rg
+48 303 516 59 re f
+0.78 0.80 0.78 RG 0.75 w
+48 303 516 59 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 343.70 Tm (Update the top header bar on the Services, Gallery, and Quote pages across desktop, tablet, and mobile so all three) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 330.70 Tm (pages share the exact same branded header: brand green background \(#17572A\) with gold text \(#E5B83B\). Keep the) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 317.70 Tm (business name text and everything else unchanged.) Tj ET
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 278.00 Tm (Prompt 2 - Update Quote Page Subtitle) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 264.00 Tm (Replace [Owner Name] with that website's owner or business name.) Tj ET
+0.965 0.968 0.965 rg
+48 210 516 46 re f
+0.78 0.80 0.78 RG 0.75 w
+48 210 516 46 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 237.70 Tm (On the Quote page, replace the subtitle text directly beneath "Get a Free Quote" with "Call or text [Owner Name]) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 224.70 Tm (today". Keep all other Quote page elements unchanged.) Tj ET
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 185.00 Tm (Prompt 3 - Temporarily Disable the Directory Footer Link) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 171.00 Tm (Keeps the footer looking identical while disabling clicks until you are ready to re-enable it.) Tj ET
+0.965 0.968 0.965 rg
+48 104 516 59 re f
+0.78 0.80 0.78 RG 0.75 w
+48 104 516 59 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 144.70 Tm (Make a temporary change across all pages on desktop, tablet, and mobile: keep the white "Knoxville Neighborhood) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 131.70 Tm (Services" footer bar looking completely identical, but disable its link so clicking or tapping it does not go anywhere) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 118.70 Tm (\(remove the href, disable pointer events, and prevent click navigation\).) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.5 Tf 1 0 0 1 284.26 28.00 Tm (Page 2 of 3) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5485 >>
+stream
+0.45 0.48 0.45 rg
+BT /F1 8.5 Tf 1 0 0 1 48.00 762.00 Tm (AI Studio Website Update Prompts  |  Copy & Paste Reference) Tj ET
+0.86 0.88 0.86 RG 0.6 w
+48 756 m 564 756 l S
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 725.00 Tm (Prompt 4 - Remove "Slide 1 of 3" Label From Switcher Bar) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 711.00 Tm (Applies cleanly across all pages and platforms.) Tj ET
+0.965 0.968 0.965 rg
+48 644 516 59 re f
+0.78 0.80 0.78 RG 0.75 w
+48 644 516 59 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 684.70 Tm (Remove the "SLIDE 1 OF 3" text and slide title label from the slide switcher bar across all pages and platforms,) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 671.70 Tm (keeping only the centered pagination dots \(solid gold active pill #F5B800 and grey inactive dots\) cleanly centered) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 658.70 Tm (between the left and right buttons.) Tj ET
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 619.00 Tm (Prompt 5 - Mobile & Tablet Two-Row Navigation \(Preserve Desktop & Placement\)) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 605.00 Tm (Includes safeguards so Desktop, the Home hero image, and Home/Services button locations stay untouched.) Tj ET
+0.965 0.968 0.965 rg
+48 252 516 345 re f
+0.78 0.80 0.78 RG 0.75 w
+48 252 516 345 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 578.70 Tm (Update the navigation layout ONLY on Mobile and Tablet across all 4 pages \(Home, Services, Gallery, and Quote\) so) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 565.70 Tm (they share a unified two-row navigation bar placed directly below the sticky call pill and above the Knoxville) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 552.70 Tm (Neighborhood Services footer. Leave Desktop and the Home screen hero completely untouched, and keep the Home) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 539.70 Tm (and Services buttons in their exact existing position, spacing, height, and sizing.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 513.70 Tm (1. Top Navigation Row \(Mobile & Tablet\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 500.70 Tm (- Left button: Pill-shaped button labeled "Gallery" with a solid-filled landscape/photo icon on the left \(no < or > arrows\).) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 487.70 Tm (- Center indicator: 4 clickable pagination dots in exact left-to-right order: 1. Home, 2. Services, 3. Gallery, 4. Quote.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 474.70 Tm (Active page dot expands into a solid gold pill \(#F5B800\); the other 3 remain small grey dots.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 461.70 Tm (- Right button: Pill-shaped button labeled "Quote" with a solid-filled document/estimate icon on the left \(no < or >) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 448.70 Tm (arrows\).) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 435.70 Tm (- Pill Styling: Inactive = black background \(#000000\), white outline, solid white icon, white text. Active = solid gold fill) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 422.70 Tm (\(#F5B800\), solid black icon \(#000000\), black text.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 396.70 Tm (2. Bottom Navigation Row \(Home & Services\):) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 383.70 Tm (- Keep Home \(left\) and Services \(right\) in their exact existing locations and dimensions \(do NOT override their width,) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 370.70 Tm (padding, height, or circle size\).) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 357.70 Tm (- Styling: Inactive = black circle with white outline, solid white icon, white text. Active = solid gold circle \(#F5B800\), solid) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 344.70 Tm (black icon \(#000000\), gold text \(#F5B800\) underneath.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 318.70 Tm (3. Exact Active States:) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 305.70 Tm (- Home active: Dot 1 gold + Home circle/text gold; Services, Gallery, Quote inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 292.70 Tm (- Services active: Dot 2 gold + Services circle/text gold; Home, Gallery, Quote inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 279.70 Tm (- Gallery active: Dot 3 gold + Gallery pill solid gold with black icon/text; Home, Services, Quote inactive.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 266.70 Tm (- Quote active: Dot 4 gold + Quote pill solid gold with black icon/text; Home, Services, Gallery inactive.) Tj ET
+0.090 0.341 0.165 rg
+BT /F2 11 Tf 1 0 0 1 48.00 227.00 Tm (Prompt 6 - Solid Filled Icons & Unified Highlight Color Scheme Across All Platforms) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.8 Tf 1 0 0 1 48.00 213.00 Tm (Ensures Gallery and Quote icons match the bold solid black fill of the Services and Home icons when highlighted.) Tj ET
+0.965 0.968 0.965 rg
+48 120 516 85 re f
+0.78 0.80 0.78 RG 0.75 w
+48 120 516 85 re S
+0.10 0.10 0.10 rg
+BT /F1 9.3 Tf 1 0 0 1 61.00 186.70 Tm (When highlighted, make all navigation pills, circles, and dots share the exact same color scheme across Desktop,) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 173.70 Tm (Tablet, and Mobile: solid gold background \(#F5B800\) with solid black \(#000000\) icons and text. Change the Gallery) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 160.70 Tm (and Quote pill icons from thin outline strokes to solid-filled icons \(fill="currentColor" with cutout details\) so they appear) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 147.70 Tm (solid black on gold when highlighted and solid white on black when inactive, matching the Services clipboard and) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 61.00 134.70 Tm (Home icons.) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.5 Tf 1 0 0 1 284.26 28.00 Tm (Page 3 of 3) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000000389 00000 n 
+0000005921 00000 n 
+0000006067 00000 n 
+0000011700 00000 n 
+0000011846 00000 n 
+0000017383 00000 n 
+0000017530 00000 n 
+trailer
+<< /Size 12 /Root 11 0 R >>
+startxref
+17580
+%%EOF

@@ -1,0 +1,540 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] /Count 7 >>
+endobj
+6 0 obj
+<< /Length 5382 >>
+stream
+0.090 0.341 0.165 rg
+46 662 520 82 re f
+0.961 0.722 0.000 rg
+46 662 520 4.5 re f
+0.961 0.722 0.000 rg
+BT /F2 18.5 Tf 1 0 0 1 64.00 713.00 Tm (Digital Business Card - Master Template Prompt) Tj ET
+0.96 0.97 0.96 rg
+BT /F1 9.2 Tf 1 0 0 1 64.00 694.00 Tm (Exact Layout, Styling, Navigation & Operational Blueprint for Building New Client Websites in AI Studio \(Desktop,) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 64.00 681.80 Tm (Tablet, iPhone & Android\)) Tj ET
+0.985 0.972 0.920 rg
+46 566.6 520 81.4 re f
+0.961 0.722 0.000 rg
+46 566.6 3.5 81.4 re f
+0.090 0.341 0.165 rg
+BT /F2 9.5 Tf 1 0 0 1 60.00 631.00 Tm (HOW TO BUILD A NEW WEBSITE USING THIS PDF \(2 EASY STEPS\)) Tj ET
+0.18 0.18 0.18 rg
+BT /F1 9 Tf 1 0 0 1 60.00 617.00 Tm (1. Start a new app in AI Studio and attach this PDF directly to your first message \(or paste the sections below\).) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 604.40 Tm (2. Fill in the New Client Intake Prompt \(Step 1\) with the new business's name, phone, brand colors, services, hours, ZIP) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 591.80 Tm (code, and attach/provide their Home card graphics and gallery photos. Say: "Build this exact digital business card template) Tj ET
+BT /F1 9 Tf 1 0 0 1 60.00 579.20 Tm (from the attached PDF using the client details below.") Tj ET
+0.090 0.341 0.165 rg
+46 538.6 40.8 14.5 re f
+0.961 0.722 0.000 rg
+BT /F2 7.8 Tf 1 0 0 1 52.00 543.10 Tm (STEP 1) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 12.2 Tf 1 0 0 1 95.76 542.10 Tm (New Client Intake Prompt \(Fill In Per Business\)) Tj ET
+0.82 0.85 0.82 RG 0.8 w
+46 532.6 m 566 532.6 l S
+0.090 0.341 0.165 rg
+BT /F2 10.5 Tf 1 0 0 1 46.00 512.60 Tm (Copy, Fill In Bracketed Fields, and Send Alongside This PDF) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.5 Tf 1 0 0 1 46.00 498.60 Tm (Only the fields below change between clients. Every layout proportion, interaction, device rule, and navigation element stays an exact 1:1) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 46.00 487.10 Tm (copy of this template.) Tj ET
+0.966 0.969 0.966 rg
+46 64.80000000000001 520 414.8 re f
+0.78 0.80 0.78 RG 0.75 w
+46 64.80000000000001 520 414.8 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 462.70 Tm (Build an exact replica of the Digital Business Card Master Template specified in the attached PDF using the following client) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 450.30 Tm (details in CLIENT_CONFIG:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 425.50 Tm (- Business Name: [e.g., Smith Plumbing & Drain]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 413.10 Tm (- Owner First Name \(or Business Name for Quote CTA\): [e.g., Mike]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 400.70 Tm (- Industry / Services Kicker: [e.g., Residential & Commercial Plumbing Services]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 388.30 Tm (- Primary Call Phone: [e.g., 865-555-0199]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 375.90 Tm (- Text / SMS Phone \(leave blank if using Email instead\): [e.g., 865-555-0144]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 363.50 Tm (- Email \(leave blank if using Text/SMS instead\): [e.g., ]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 351.10 Tm (- Primary Brand Color \(--green - call strip, Services/Gallery/Quote headers, home fallback\): [e.g., #17572A]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 338.70 Tm (- Brand Accent / Header Text Color \(--acc - header text, badges, accents\): [e.g., #E5B83B]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 326.30 Tm (- Navigation Highlight Gold \(--nav-gold - KEEP LOCKED\): #F5B800) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 313.90 Tm (- Quote Heading: Get a Free Quote) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 301.50 Tm (- Quote Subtitle: Call or text [Owner First Name] today) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 289.10 Tm (- Business Hours \(multi-line\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 276.70 Tm (  Business Hours:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 264.30 Tm (  Mon-Sat 8:00 AM-8:00 PM) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 251.90 Tm (  Closed Sundays) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 239.50 Tm (- Service Area Text: [e.g., Serving Knoxville, Farragut & East TN]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 227.10 Tm (- Service Area ZIP Code \(for map modal\): [e.g., 37919]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 214.70 Tm (- Quote Badge Text: [e.g., Free Estimates - Residential & Commercial]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 202.30 Tm (- Social Profile URL \(optional, leave blank to hide\): [e.g., ]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 189.90 Tm (- Directory Footer Label: Knoxville Neighborhood Services) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 177.50 Tm (- Directory URL: [e.g., https://knslink.com/?ref=client-slug]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 165.10 Tm (- Directory Link Enabled \(false = temporarily disabled, true = clickable\): false) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 152.70 Tm (- Services Mode: text-grid \(or "graphic" for 2-sided card back image\)) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 140.30 Tm (- Home Card Graphic \(Desktop Landscape\): [attach/provide file]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 127.90 Tm (- Home Card Graphic \(Mobile Portrait\): [attach/provide file]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 115.50 Tm (- Services List \(6 bullet items\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 103.10 Tm (  1. [Service 1]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 90.70 Tm (  2. [Service 2]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 78.30 Tm (  3. [Service 3]) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 1 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 6489 >>
+stream
+0.42 0.45 0.42 rg
+BT /F1 8.2 Tf 1 0 0 1 46.00 764.00 Tm (Digital Business Card  |  AI Studio Master Template Prompt \(Exact Layout & Operations\)) Tj ET
+0.85 0.87 0.85 RG 0.6 w
+46 758 m 566 758 l S
+0.45 0.48 0.45 rg
+BT /F3 8.3 Tf 1 0 0 1 46.00 732.00 Tm (Copy, Fill In Bracketed Fields, and Send Alongside This PDF \(continued\)) Tj ET
+0.966 0.969 0.966 rg
+46 595.4 520 129.60000000000002 re f
+0.78 0.80 0.78 RG 0.75 w
+46 595.4 520 129.60000000000002 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 708.10 Tm (  4. [Service 4]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 695.70 Tm (  5. [Service 5]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 683.30 Tm (  6. [Service 6]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 670.90 Tm (- Featured Service Photo Cards \(4 items, each with title, photo, and matching galleryIndex 0..N\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 658.50 Tm (  1. [Title 1] -> [Photo / galleryIndex]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 646.10 Tm (  2. [Title 2] -> [Photo / galleryIndex]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 633.70 Tm (  3. [Title 3] -> [Photo / galleryIndex]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 621.30 Tm (  4. [Title 4] -> [Photo / galleryIndex]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 608.90 Tm (- Gallery Photos \(attach/provide 4-10 photos with brief alt descriptions\)) Tj ET
+0.090 0.341 0.165 rg
+46 569.4 59.8 14.5 re f
+0.961 0.722 0.000 rg
+BT /F2 7.8 Tf 1 0 0 1 52.00 573.90 Tm (RULE SET 1) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 12.2 Tf 1 0 0 1 114.77 572.90 Tm (Single-File Architecture, Device Detection, Screen Lock & Android Auto-Fit) Tj ET
+0.82 0.85 0.82 RG 0.8 w
+46 563.4 m 566 563.4 l S
+0.090 0.341 0.165 rg
+BT /F2 10.5 Tf 1 0 0 1 46.00 543.40 Tm (Core Technical Architecture & Pre-Paint Device Classification) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.5 Tf 1 0 0 1 46.00 529.40 Tm (AI BUILD INSTRUCTION: Implement EVERY rule in Rule Sets 1 through 4 verbatim with zero omissions.) Tj ET
+0.966 0.969 0.966 rg
+46 57.49999999999994 520 464.40000000000003 re f
+0.78 0.80 0.78 RG 0.75 w
+46 57.49999999999994 520 464.40000000000003 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 505.00 Tm (1. SINGLE-FILE ARCHITECTURE & FONTS:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 492.60 Tm (- Build the entire website inside a single self-contained /index.html using clean vanilla HTML, CSS, and JavaScript \(IIFE\) with) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 480.20 Tm (zero external JS frameworks required at runtime.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 467.80 Tm (- Load Google Fonts: Playfair Display \(700\), Roboto Condensed \(700\), and Roboto \(400, 500, 700\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 455.40 Tm (- Include full SEO metadata synced to the business: <title>, <meta name="description">, OpenGraph \(og:title, og:description,) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 443.00 Tm (og:type, og:image\), Twitter Card \(summary_large_image\), inline brand SVG favicon, and Schema.org LocalBusiness) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 430.60 Tm (JSON-LD with telephone, areaServed, PostalAddress, and OfferCatalog.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 418.20 Tm (- Centralize all client data in a single CLIENT_CONFIG object at the top of the inline <script> and apply CSS variables) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 405.80 Tm (\(--green, --acc, --action\) and DOM text dynamically from CLIENT_CONFIG.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 381.00 Tm (2. PRE-PAINT DEVICE CLASSIFICATION SCRIPT \(Must run synchronously in <head> before CSS paints\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 368.60 Tm (- Compute viewport dimensions W = window.innerWidth, H = window.innerHeight, and touch detection:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 356.20 Tm (  isTouch = \('ontouchstart' in window\) || \(navigator.maxTouchPoints > 0\) || matchMedia\('\(pointer: coarse\)'\).matches) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 343.80 Tm (- Toggle 4 exact classes on document.documentElement \(<html>\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 331.40 Tm (  * html.alz-m : H > W || W < 600 \(portrait mobile & portrait tablet\)) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 319.00 Tm (  * html.alz-ph : isM && W < 600 \(phones only: iPhone & Android\)) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 306.60 Tm (  * html.alz-tab : \(isM && !isPh\) || \(!isM && \(\(W <= 1200 && W / H <= 1.55\) || \(isTouch && W <= 1400\)\)\) \(portrait & landscape) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 294.20 Tm (  tablets\)) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 281.80 Tm (  * html.alz-ios : /iPhone|iPod/i.test\(navigator.userAgent || ''\) && isPh \(iPhone Safari only\)) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 269.40 Tm (- Expose window.__alzSyncDeviceClasses and re-run on debounced resize \(60ms\) and orientationchange \(120ms\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 244.60 Tm (3. PROPORTIONAL SCALING TOKENS:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 232.20 Tm (- :root defaults: --back: #0a0a0a; --topband: #000000; --sbar: #111111; --divider: #333634; --call-pill: #0a0703; --nav-bg:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 219.80 Tm (#000000; --footer-bg: #ffffff; --footer-ink: #111111; --ink: #ffffff; --muted: rgba\(255,255,255,0.72\); --nav-gold: #f5b800;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 207.40 Tm (--action-ink: #0a0a0a;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 195.00 Tm (- Base scaling unit \(Desktop & Landscape Tablet\): --px: min\(100vw / 1366, 100dvh / 768\);) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 182.60 Tm (- Portrait Mobile/Tablet \(html.alz-m\): --px: min\(100vw / 375, 100dvh / 812\);) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 157.80 Tm (4. SCREEN LOCK RULES FOR DESKTOP, TABLET, ANDROID & IPHONE SAFARI:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 145.40 Tm (- Viewport meta: <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" /> and <meta) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 133.00 Tm (name="theme-color" content="#000000" />.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 120.60 Tm (- Desktop, Tablet & Android Screen Lock \(zero unwanted vertical page scrolling\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 108.20 Tm (  html, body { width: 100%; height: 100dvh; background: #000000; overflow: hidden; overflow: clip; -webkit-text-size-adjust:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 95.80 Tm (  100%; text-size-adjust: 100%; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 83.40 Tm (  .alz-app { position: relative; width: 100%; height: 100dvh; background: #000000; overflow: hidden; overflow: clip; perspective:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 71.00 Tm (  2500px; }) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 2 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 6734 >>
+stream
+0.42 0.45 0.42 rg
+BT /F1 8.2 Tf 1 0 0 1 46.00 764.00 Tm (Digital Business Card  |  AI Studio Master Template Prompt \(Exact Layout & Operations\)) Tj ET
+0.85 0.87 0.85 RG 0.6 w
+46 758 m 566 758 l S
+0.45 0.48 0.45 rg
+BT /F3 8.3 Tf 1 0 0 1 46.00 732.00 Tm (Core Technical Architecture & Pre-Paint Device Classification \(continued\)) Tj ET
+0.966 0.969 0.966 rg
+46 397 520 328 re f
+0.78 0.80 0.78 RG 0.75 w
+46 397 520 328 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 708.10 Tm (- iPhone Safari Screen Lock + Swipe-to-Shrink Compact URL Pill \(html.alz-ios\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 695.70 Tm (  html.alz-ios { height: auto; overflow-x: clip; overflow-y: visible; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 683.30 Tm (  html.alz-ios body { height: auto; min-height: calc\(100lvh + 160px\); overflow-x: clip; overflow-y: visible; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 670.90 Tm (  html.alz-ios .alz-app { position: sticky; top: 0; height: 100dvh; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 658.50 Tm (- Phone Inner-Page Scroll Lock:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 646.10 Tm (  * html.alz-ph .alz-services-textgrid { overflow: hidden; overflow: clip; overscroll-behavior: none; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 633.70 Tm (  * html.alz-ios .alz-services-textgrid { overscroll-behavior: auto; touch-action: pan-y; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 621.30 Tm (  * html.alz-ios .alz-quote-body { padding: clamp\(10px, 2dvh, 20px\) 18px; overflow: hidden; overflow: clip; touch-action: pan-y;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 608.90 Tm (  }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 584.10 Tm (5. TOP BRANDED HEADERS & ANDROID AUTO-FIT HEADER RULE \(Zero Truncation on Any Android Width\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 571.70 Tm (- Top business name bar \(.alz-topband\) appears at the top of Slide 1 \(Services\), Slide 2 \(Gallery\), and Slide 3 \(Quote\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 559.30 Tm (- Branded colors on ALL three pages across Desktop, Tablet, and Mobile:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 546.90 Tm (  background: var\(--green\); border-bottom: 1px solid rgba\(229, 184, 59, 0.22\); title color: var\(--acc\);) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 534.50 Tm (- Base sizing \(Desktop\): min-height: 58px; padding: 10px 18px; title Playfair Display 700, 40px, line-height: 1.12, white-space:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 522.10 Tm (nowrap, max-width: 100%, centered.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 509.70 Tm (- Tablet & Phone bar \(html.alz-tab, html.alz-ph\): min-height: 46px; padding: 8px 14px;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 497.30 Tm (- Tablet & iPhone title \(html.alz-tab, html.alz-ios\): font-size: 30px;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 484.90 Tm (- Android Phone CSS baseline \(html.alz-ph:not\(.alz-ios\) .alz-topband-title\): font-size: clamp\(18px, 5.8vw, 24px\);) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 472.50 Tm (- Android Phone JS Auto-Fit Function fitAndroidHeaderTitles\(\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 460.10 Tm (  For every .alz-topband-title: clear inline style.fontSize; if not Android phone \(alz-ph && !alz-ios\) or !clientWidth, return; read) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 447.70 Tm (  computed fontSize; while \(title.scrollWidth > title.clientWidth && currentSize > 14\) decrement by 0.5px and apply inline) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 435.30 Tm (  fontSize.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 422.90 Tm (  Call fitAndroidHeaderTitles\(\) on boot, on every slide switch \(goToSlide\), after every 3D flip finishes, and on resize /) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 410.50 Tm (  orientationchange.) Tj ET
+0.090 0.341 0.165 rg
+46 371 59.8 14.5 re f
+0.961 0.722 0.000 rg
+BT /F2 7.8 Tf 1 0 0 1 52.00 375.50 Tm (RULE SET 2) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 12.2 Tf 1 0 0 1 114.77 374.50 Tm (3D Card Flip System & Exact Layout of All 4 Pages) Tj ET
+0.82 0.85 0.82 RG 0.8 w
+46 365 m 566 365 l S
+0.090 0.341 0.165 rg
+BT /F2 10.5 Tf 1 0 0 1 46.00 345.00 Tm (Front Face \(Home\) + Back Face 3-Slide Carousel \(Services, Gallery, Quote\) + Map Modal) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.5 Tf 1 0 0 1 46.00 331.00 Tm (Preserve exact flexbox structure, spacing, proportions, and touch/keyboard interactions.) Tj ET
+0.966 0.969 0.966 rg
+46 57.5 520 266 re f
+0.78 0.80 0.78 RG 0.75 w
+46 57.5 520 266 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 306.60 Tm (1. 3D CARD FLIP & FULL-VIEWPORT SHELL:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 294.20 Tm (- Structure: .alz-app > .alz-card > section#frontFace.alz-face + section#backFace.alz-face[hidden].) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 281.80 Tm (- NEVER wrap desktop or tablet in a narrow 480px container; keep desktop full-viewport \(100% width x 100dvh\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 269.40 Tm (- 3D half-turn flip \(flipToFace\(showBack, targetSlide\)\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 257.00 Tm (  Animate .alz-card transform to rotateY\(+90deg or -90deg\) over 220ms cubic-bezier\(0.4, 0, 0.2, 1\); at 220ms swap hidden) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 244.60 Tm (  attributes between #frontFace and #backFace, set targetSlide if flipping to back, jump transition: none to opposite +/-90deg,) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 232.20 Tm (  force reflow \(offsetWidth\), then animate to rotateY\(0deg\) over 220ms cubic-bezier\(0.2, 0.8, 0.2, 1\). Prevent overlapping flips) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 219.80 Tm (  with an isFlipping lock.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 195.00 Tm (2. PAGE 1 - FRONT FACE \(HOME SCREEN\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 182.60 Tm (- .alz-home-stage: flex: 1 1 0; min-height: 0; width: 100%; position: relative; background: var\(--green\); overflow: hidden;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 170.20 Tm (- #homeCardImg \(.alz-home-img\): display: block; width: 100%; height: 100%; object-fit: fill; user-select: none; pointer-events:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 157.80 Tm (none;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 145.40 Tm (- Automatically load homeGraphicUrl when html.alz-m is active, and homeGraphicDesktopUrl on Desktop & landscape tablet) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 133.00 Tm (\(syncHomeCardImage\). Include graceful branded .alz-home-fallback overlay if the image errors.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 108.20 Tm (3. BACK FACE - 3-SLIDE CAROUSEL STAGE \(.alz-slides-viewport\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 95.80 Tm (- Three absolute full-size .alz-slide panels \(#slide0 Services, #slide1 Gallery, #slide2 Quote\) with smooth 220ms opacity +) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 83.40 Tm (240ms cubic-bezier\(0.22, 1, 0.36, 1\) +/-24px horizontal transition \(.is-active, .is-left, .is-right\).) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 3 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 6476 >>
+stream
+0.42 0.45 0.42 rg
+BT /F1 8.2 Tf 1 0 0 1 46.00 764.00 Tm (Digital Business Card  |  AI Studio Master Template Prompt \(Exact Layout & Operations\)) Tj ET
+0.85 0.87 0.85 RG 0.6 w
+46 758 m 566 758 l S
+0.45 0.48 0.45 rg
+BT /F3 8.3 Tf 1 0 0 1 46.00 732.00 Tm (Front Face \(Home\) + Back Face 3-Slide Carousel \(Services, Gallery, Quote\) + Map Modal \(continued\)) Tj ET
+0.966 0.969 0.966 rg
+46 149 520 576 re f
+0.78 0.80 0.78 RG 0.75 w
+46 149 520 576 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 708.10 Tm (4. PAGE 2 - SLIDE 1: SERVICES \(#slide0\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 695.70 Tm (- Branded .alz-topband header at top.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 683.30 Tm (- Supports servicesMode = 'text-grid' \(default\) or 'graphic' \(full-bleed 2-sided card back graphic\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 670.90 Tm (- Text-grid mode on Desktop & Tablet:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 658.50 Tm (  * Centered uppercase kicker \(.alz-services-kicker, color: var\(--acc\), letter-spacing: 0.14em\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 646.10 Tm (  * .alz-services-list: 3-column grid \(2-column on html.alz-m tablet\), max-width: 960px, dark translucent pill cards) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 633.70 Tm (  \(rgba\(255,255,255,0.04\), 1px solid rgba\(255,255,255,0.08\), radius 10px\) with 8px accent dot.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 621.30 Tm (  * .alz-featured-grid: 4-column photo card grid \(2x2 on html.alz-m tablet\), max-width: 1120px, flex: 1 1 0; min-height: 0. Each) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 608.90 Tm (  card shows object-fit: cover photo + dark bottom gradient + centered bottom white bold label \(html:not\(.alz-ph\)\). Clicking a) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 596.50 Tm (  card jumps directly to that photo in Gallery \(setGalleryIndex\(card.galleryIndex\); goToSlide\(1\)\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 584.10 Tm (- Text-grid mode on Phones ONLY \(html.alz-ph\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 571.70 Tm (  * Hide .alz-services-header and .alz-featured-grid \(display: none\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 559.30 Tm (  * Switch .alz-services-list to 1-column centered \(max-width: 340px\), compact responsive padding/gap \(clamp\), and include) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 546.90 Tm (  any unique extra service titles from featuredServiceCards \(.is-mobile-only\) without duplicating existing bullets so all services) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 534.50 Tm (  fit cleanly inside the locked phone viewport with zero scroll.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 509.70 Tm (5. PAGE 3 - SLIDE 2: EDGE-TO-EDGE GALLERY \(#slide1\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 497.30 Tm (- Branded .alz-topband header at top.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 484.90 Tm (- .alz-gallery-stage: flex: 1 1 0; min-height: 0; background: #000000; touch-action: pan-y; cursor: pointer;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 472.50 Tm (- #galleryMainImg: full-bleed object-fit: cover with per-photo objectPosition and device-aware URL \(image on phones &) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 460.10 Tm (portrait tablets; desktopImage on desktop & landscape tablets\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 447.70 Tm (- Top-right counter badge \(.alz-gallery-counter, "1 / N", tabular-nums, rgba\(0,0,0,0.7\) pill\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 435.30 Tm (- Interactions: Tap/click advances to next photo \(suppressed 400ms after a swipe\). Touch swipe locks axis once |dx| or |dy| >) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 422.90 Tm (8 \(horizontal if |dx| > |dy| * 1.1\), live damped drag dx * 0.38 clamped to +/-90px, commits next/prev slide if |dx| >= 34px or \(|dx|) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 410.50 Tm (>= 18px && dt < 260ms\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 398.10 Tm (- Full-width black thumbnail strip \(.alz-thumb-bar\): 58x58px square buttons \(52x52px on html.alz-m\), centered when fitting,) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 385.70 Tm (auto-switches to flex-start + smooth scroll centering active thumb when overflowing \(syncThumbBarAlignment\). Active thumb) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 373.30 Tm (border: 2px solid var\(--acc\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 348.50 Tm (6. PAGE 4 - SLIDE 3: QUOTE / CONTACT \(#slide2\) + IN-APP GOOGLE MAPS MODAL:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 336.10 Tm (- Branded .alz-topband header at top.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 323.70 Tm (- Centered .alz-quote-card on #0a0a0a background:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 311.30 Tm (  * Heading: Playfair Display 700 \("Get a Free Quote"\), 54*--px base, 40*--px desktop, clamp\(26px, 7.2vw, 32px\) phones.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 298.90 Tm (  * Subtitle: "Call or text [Owner First Name] today".) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 286.50 Tm (  * Evenly spaced circular action buttons \(.alz-actions-row\) in fixed-width slots: \(1\) Call \(tel:+1...\), \(2\) Email \(mailto:\) if email set) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 274.10 Tm (  OR Text \(sms:+1...\) if SMS contact exists, \(3\) Area \(opens in-app map modal\). Desktop: 66*--px circles with 30*--px icons;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 261.70 Tm (  Mobile: 50px circles with 21px icons.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 249.30 Tm (  * Multi-line business hours \(.alz-quote-hours, white-space: pre-line\), 1px divider \(.alz-quote-divider\), accent pill badge) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 236.90 Tm (  \(.alz-quote-badge\), optional circular social link \(hidden if socialUrl is blank\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 224.50 Tm (- In-App No-API-Key Google Maps Radius Modal \(#mapModalBackdrop\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 212.10 Tm (  * Fixed full-screen dark backdrop \(rgba\(0,0,0,0.82\)\), centered dark card \(max-width: 560px\), header "Service Area Map" +) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 199.70 Tm (  circular close X button.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 187.30 Tm (  * Lazy-loaded Google Maps iframe \(maps.google.com/maps?q=[ZIP]&z=10&output=embed\) inside 4:3 \(max 55dvh\)) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 174.90 Tm (  container with centered pointer-events: none circular radius ring \(44% width, 3px solid var\(--acc\), rgba\(229,184,59,0.14\) fill\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 162.50 Tm (  * Footer with service area text + ZIP and "Open in Google Maps" pill link. Closes via X button, backdrop click, or Escape key.) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 4 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 7135 >>
+stream
+0.42 0.45 0.42 rg
+BT /F1 8.2 Tf 1 0 0 1 46.00 764.00 Tm (Digital Business Card  |  AI Studio Master Template Prompt \(Exact Layout & Operations\)) Tj ET
+0.85 0.87 0.85 RG 0.6 w
+46 758 m 566 758 l S
+0.090 0.341 0.165 rg
+46 726 59.8 14.5 re f
+0.961 0.722 0.000 rg
+BT /F2 7.8 Tf 1 0 0 1 52.00 730.50 Tm (RULE SET 3) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 12.2 Tf 1 0 0 1 114.77 729.50 Tm (Sticky Call Strip, Unified Navigation System & Directory Footer) Tj ET
+0.82 0.85 0.82 RG 0.8 w
+46 720 m 566 720 l S
+0.090 0.341 0.165 rg
+BT /F2 10.5 Tf 1 0 0 1 46.00 700.00 Tm (Exact Vertical Stack, Unified #F5B800 Gold/Black Highlighting & Preserved Home/Services Placement) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.5 Tf 1 0 0 1 46.00 686.00 Tm (CRITICAL: Preserve the exact row order, original Home/Services positions, solid icons, and active state matrix below.) Tj ET
+0.966 0.969 0.966 rg
+46 65.29999999999995 520 613.2 re f
+0.78 0.80 0.78 RG 0.75 w
+46 65.29999999999995 520 613.2 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 661.60 Tm (1. EXACT VERTICAL STACK ORDER \(TOP TO BOTTOM\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 649.20 Tm (- Front Face \(#frontFace\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 636.80 Tm (  [Home Stage] -> [Brand Call Strip] -> [Mobile/Tablet Top Nav Row \(hidden on desktop\)] -> [Black Bottom Nav: Home |) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 624.40 Tm (  Services] -> [Compact White Directory Footer]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 612.00 Tm (- Back Face \(#backFace\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 599.60 Tm (  [3-Slide Viewport] -> [Brand Call Strip] -> [Desktop Switcher Bar \(desktop only\)] / [Mobile/Tablet Top Nav Row \(mobile &) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 587.20 Tm (  tablet only\)] -> [Black Bottom Nav: Home | Services] -> [Compact White Directory Footer]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 562.40 Tm (2. BRAND CALL STRIP \(.alz-call-strip - ALWAYS DIRECTLY ABOVE SWITCHER/NAV ON BOTH FACES\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 550.00 Tm (- Full-width bar with background: var\(--green\); padding: calc\(12 * var\(--px\)\) 0; centered single black pill \(.alz-call-pill\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 537.60 Tm (- Pill styling: height: calc\(38 * var\(--px\)\); padding: 0 calc\(22 * var\(--px\)\); background: #0a0703; border: 1px solid) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 525.20 Tm (rgba\(255,255,255,0.14\); border-radius: calc\(50 * var\(--px\)\); font-size: calc\(17 * var\(--px\)\) bold white; 16*--px phone icon in) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 512.80 Tm (var\(--acc\); no glow.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 500.40 Tm (- Hover/focus highlights border & text to #F5B800 \(var\(--nav-gold\)\) with subtle brightness\(1.1\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 475.60 Tm (3. DESKTOP SWITCHER BAR \(.alz-sbar-desktop - DESKTOP ONLY, BACK FACE\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 463.20 Tm (- Hidden on html.alz-m and html.alz-tab. Background: #111111; border-top: 1px solid rgba\(255,255,255,0.08\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 450.80 Tm (- Inner container: max-width: calc\(730 * var\(--px\)\); margin: 0 auto; 3-column grid \(1fr auto 1fr\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 438.40 Tm (- NO "SLIDE 1 OF 3" label and NO slide title text! Center slot shows ONLY 3 clickable pagination dots: 9*--px grey \(#7a7a7a\),) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 426.00 Tm (active expands to 24*--px solid #F5B800.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 413.60 Tm (- Left & Right cyclic switcher pills \(#1d1d1d bg, 1px white/28% border, white bold text\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 401.20 Tm (  * Slide 1 \(Services\): [< Quote] | dots | [Gallery >]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 388.80 Tm (  * Slide 2 \(Gallery\) : [< Services] | dots | [Quote >]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 376.40 Tm (  * Slide 3 \(Quote\) : [< Gallery] | dots | [Services >]) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 364.00 Tm (- Hover/active/focus fills pill solid #F5B800 with #000000 black text.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 339.20 Tm (4. MOBILE & TABLET UNIFIED TOP NAVIGATION ROW \(.alz-mt-sbar - MOBILE & TABLET ONLY, BOTH FACES\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 326.80 Tm (- Hidden on Desktop; display: block on html.alz-m and html.alz-tab \(replaces .alz-sbar-desktop\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 314.40 Tm (- Background: #111111; padding: 7px 12px \(9px 18px on html.alz-tab\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 302.00 Tm (- Inner container \(.alz-mt-sbar-inner\): max-width: calc\(730 * var\(--px\)\); margin: 0 auto; on landscape tablet; max-width: 100%) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 289.60 Tm (on html.alz-m; 3-column grid \(1fr auto 1fr\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 277.20 Tm (- Left button: Pill labeled "Gallery" with a SOLID-FILLED landscape/photo SVG icon on the left \(NO < or > arrows\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 264.80 Tm (- Center indicator: 4 clickable pagination dots in exact left-to-right order: 0: Home, 1: Services, 2: Gallery, 3: Quote. Inactive) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 252.40 Tm (dots: 9px grey #7a7a7a \(10px tablet\); active dot expands into solid #F5B800 pill \(24px mobile, 28px tablet\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 240.00 Tm (- Right button: Pill labeled "Quote" with a SOLID-FILLED document/estimate SVG icon on the left \(NO < or > arrows\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 227.60 Tm (- Pill styling: min-width: 102px, height: 36px, font-size: 14px \(118px / 40px / 15px on tablet\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 215.20 Tm (  * Inactive: #000000 background, 1.5px solid #ffffff outline, solid white icon, white text.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 202.80 Tm (  * Active \(highlighted\): solid #F5B800 background & border, solid #000000 black icon, #000000 black text.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 178.00 Tm (5. BLACK BOTTOM NAVIGATION BAR \(.alz-nav - HOME | SERVICES - ALL PLATFORMS, BOTH FACES\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 165.60 Tm (- Background: #000000; border-top: 1px solid #333634.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 153.20 Tm (- LOCKED EXACT POSITIONING & SIZING \(NEVER override height, padding, max-width, gap, font-size, or circle size on) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 140.80 Tm (mobile/tablet\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 128.40 Tm (  * Base \(Desktop & Landscape Tablet\): .alz-nav-inner { width: 100%; max-width: calc\(730 * var\(--px\)\); height: calc\(94 *) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 116.00 Tm (  var\(--px\)\); margin: 0 auto; padding: 0 calc\(172 * var\(--px\)\); display: flex; align-items: center; justify-content: space-between; }) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 103.60 Tm (  * Portrait Mobile/Tablet \(html.alz-m\): .alz-nav-inner { max-width: 100%; padding: 0; display: grid; grid-template-columns: 1fr) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 91.20 Tm (  1fr; } and .alz-nav-btn { width: 100%; min-width: 0; } \(retains height: calc\(94 * var\(--px\)\)\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 78.80 Tm (  * Button: gap: calc\(8 * var\(--px\)\); font-size: calc\(17 * var\(--px\)\); font-weight: 500.) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 5 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 6201 >>
+stream
+0.42 0.45 0.42 rg
+BT /F1 8.2 Tf 1 0 0 1 46.00 764.00 Tm (Digital Business Card  |  AI Studio Master Template Prompt \(Exact Layout & Operations\)) Tj ET
+0.85 0.87 0.85 RG 0.6 w
+46 758 m 566 758 l S
+0.45 0.48 0.45 rg
+BT /F3 8.3 Tf 1 0 0 1 46.00 732.00 Tm (Exact Vertical Stack, Unified #F5B800 Gold/Black Highlighting & Preserved Home/Services Placement \(continued\)) Tj ET
+0.966 0.969 0.966 rg
+46 446.59999999999997 520 278.40000000000003 re f
+0.78 0.80 0.78 RG 0.75 w
+46 446.59999999999997 520 278.40000000000003 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 708.10 Tm (  * Circle: width: calc\(48 * var\(--px\)\); height: calc\(48 * var\(--px\)\); border-radius: 50%; border: calc\(2 * var\(--px\)\) solid #ffffff;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 695.70 Tm (  SVG icon: 23 * var\(--px\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 683.30 Tm (- UNIFIED HIGHLIGHTED COLOR SCHEME ACROSS ALL PLATFORMS \(Desktop, Tablet, Mobile\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 670.90 Tm (  * Inactive: #000000 circle, crisp white outline, solid white icon, white text.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 658.50 Tm (  * Active / Highlighted: solid #F5B800 circle fill & border, solid #000000 black icon inside, #F5B800 label underneath.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 646.10 Tm (- EXACT ACTIVE STATE MATRIX \(syncUnifiedNavStates\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 633.70 Tm (  * Mobile & Tablet:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 621.30 Tm (    - Home active : Dot 1 gold + Home circle/text gold; Services, Gallery, Quote inactive.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 608.90 Tm (    - Services active : Dot 2 gold + Services circle/text gold; Home, Gallery, Quote inactive.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 596.50 Tm (    - Gallery active : Dot 3 gold + Gallery pill solid gold/black; Home, Services, Quote inactive.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 584.10 Tm (    - Quote active : Dot 4 gold + Quote pill solid gold/black; Home, Services, Gallery inactive.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 571.70 Tm (  * Desktop: Front face -> Home active; Back face -> Services active.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 546.90 Tm (6. COMPACT WHITE DIRECTORY FOOTER \(.alz-footer - ALL PLATFORMS, BOTH FACES\):) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 534.50 Tm (- Background: #ffffff; padding: 8px 16px 10px \(8px 10px 10px on html.alz-m\); no extra safe-area padding bloat.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 522.10 Tm (- Link typography: Roboto Condensed 700, 30px desktop/tablet, clamp\(13px, 4.1vw, 17px\) on html.alz-m, color: #111111,) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 509.70 Tm (inline northeast arrow SVG \(0.8em\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 497.30 Tm (- Toggleable link via CLIENT_CONFIG.directoryLinkEnabled:) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 484.90 Tm (  * If false: remove href & target, add class .is-disabled \(pointer-events: none; cursor: default; opacity: 1\), set) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 472.50 Tm (  aria-disabled="true" tabindex="-1", and preventDefault on click. Looks 100% identical visually while clicking goes nowhere.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 460.10 Tm (  * If true: set href = CLIENT_CONFIG.directoryUrl and target = "_self".) Tj ET
+0.090 0.341 0.165 rg
+46 420.59999999999997 59.8 14.5 re f
+0.961 0.722 0.000 rg
+BT /F2 7.8 Tf 1 0 0 1 52.00 425.10 Tm (RULE SET 4) Tj ET
+0.08 0.08 0.08 rg
+BT /F2 12.2 Tf 1 0 0 1 114.77 424.10 Tm (Exact Solid-Fill SVG Icons & Operational Polish) Tj ET
+0.82 0.85 0.82 RG 0.8 w
+46 414.59999999999997 m 566 414.59999999999997 l S
+0.090 0.341 0.165 rg
+BT /F2 10.5 Tf 1 0 0 1 46.00 394.60 Tm (Exact Solid-Filled Navigation SVG Markup \(24x24 viewBox, fill="currentColor"\)) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.5 Tf 1 0 0 1 46.00 380.60 Tm (All 4 navigation icons MUST be solid-filled silhouettes \(never thin stroke outlines\) so every highlighted icon is solid black \(#000000\) on) Tj ET
+BT /F3 8.5 Tf 1 0 0 1 46.00 369.10 Tm (#F5B800 gold and solid white \(#FFFFFF\) on black.) Tj ET
+0.966 0.969 0.966 rg
+46 81.39999999999998 520 280.2 re f
+0.78 0.80 0.78 RG 0.75 w
+46 81.39999999999998 520 280.2 re S
+0.09 0.09 0.09 rg
+BT /F4 8.1 Tf 1 0 0 1 58.00 345.50 Tm (HOME ICON \(Bottom Nav Left\):) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 334.10 Tm (<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 322.70 Tm (  <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z" />) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 311.30 Tm (</svg>) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 288.50 Tm (SERVICES ICON \(Bottom Nav Right\):) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 277.10 Tm (<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 265.70 Tm (  <path fill-rule="evenodd" d="M9 2h6a1 1 0 0 1 1 1v1h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 254.30 Tm (  1-2-2V6a2 2 0 0 1 2-2h2V3a1 1 0 0 1 1-1zm1 2v1h4V4h-4zM6 13.3L7.7 11.6L10.2 14.1L16.3 8L18 9.7L10.2) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 242.90 Tm (  17.5z" />) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 231.50 Tm (</svg>) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 208.70 Tm (GALLERY ICON \(Mobile & Tablet Top Nav Left Pill\):) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 197.30 Tm (<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 185.90 Tm (  <path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 174.50 Tm (  2-2zm4 3.2a1.8 1.8 0 1 0 0 3.6a1.8 1.8 0 1 0 0-3.6zM5 17.5l4.5-5.3 3.1 3.4 3.2-4.2 3.7 6.1H5z" />) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 163.10 Tm (</svg>) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 140.30 Tm (QUOTE ICON \(Mobile & Tablet Top Nav Right Pill\):) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 128.90 Tm (<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 117.50 Tm (  <path fill-rule="evenodd" d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 106.10 Tm (  1.5V9h5.5L13 3.5zM8 12h8v2H8v-2zm0 4h5.5v2H8v-2z" />) Tj ET
+BT /F4 8.1 Tf 1 0 0 1 58.00 94.70 Tm (</svg>) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 6 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 2558 >>
+stream
+0.42 0.45 0.42 rg
+BT /F1 8.2 Tf 1 0 0 1 46.00 764.00 Tm (Digital Business Card  |  AI Studio Master Template Prompt \(Exact Layout & Operations\)) Tj ET
+0.85 0.87 0.85 RG 0.6 w
+46 758 m 566 758 l S
+0.090 0.341 0.165 rg
+BT /F2 10.5 Tf 1 0 0 1 46.00 730.00 Tm (Operational Checklist \(Performance, Accessibility & Edge Cases\)) Tj ET
+0.35 0.37 0.35 rg
+BT /F3 8.5 Tf 1 0 0 1 46.00 716.00 Tm (Verify every operational requirement below before finishing any build from this template.) Tj ET
+0.966 0.969 0.966 rg
+46 529.3 520 179.20000000000002 re f
+0.78 0.80 0.78 RG 0.75 w
+46 529.3 520 179.20000000000002 re S
+0.09 0.09 0.09 rg
+BT /F1 8.9 Tf 1 0 0 1 58.00 691.60 Tm (- ZERO-DELAY IMAGE PRELOADING: On boot, preload homeGraphicDesktopUrl, homeGraphicUrl, servicesGraphic URLs,) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 679.20 Tm (all featuredServiceCards images, and all galleryPhotos \(desktopImage & image\) into an in-memory Image cache with) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 666.80 Tm (referrerPolicy="no-referrer".) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 654.40 Tm (- E.164 PHONE FORMATTING: Convert 10-digit numbers cleanly to tel:+1XXXXXXXXXX and sms:+1XXXXXXXXXX links;) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 642.00 Tm (never expose raw unformatted tel/sms links.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 629.60 Tm (- KEYBOARD NAVIGATION: Escape closes the Service Area Map modal; ArrowLeft and ArrowRight cycle slides while on the) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 617.20 Tm (Back face \(when modal is closed\); Enter/Space on the Gallery stage advances to the next photo.) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 604.80 Tm (- VIEWPORT & ORIENTATION SYNC: On debounced resize \(60ms\) and orientationchange \(120ms\), re-run) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 592.40 Tm (__alzSyncDeviceClasses\(\), syncHomeCardImage\(\), syncServicesGraphic\(\), setGalleryIndex\(galleryIndex\),) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 580.00 Tm (syncUnifiedNavStates\(\), and fitAndroidHeaderTitles\(\).) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 567.60 Tm (- BUILD & QUALITY VERIFICATION: Verify clean compilation with zero TypeScript/lint errors, confirm Android header auto-fit) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 555.20 Tm (prevents any business name clipping, confirm iPhone Safari sticky/compact-pill screen lock works without layout jump, and) Tj ET
+BT /F1 8.9 Tf 1 0 0 1 58.00 542.80 Tm (confirm Desktop layout and Home hero remain full-viewport and undistorted.) Tj ET
+0.45 0.48 0.45 rg
+BT /F1 8.2 Tf 1 0 0 1 183.93 25.00 Tm (Page 7 of 7  |  Digital Business Card Master Template Specification) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000319 00000 n 
+0000000414 00000 n 
+0000000512 00000 n 
+0000005946 00000 n 
+0000006102 00000 n 
+0000012643 00000 n 
+0000012799 00000 n 
+0000019586 00000 n 
+0000019744 00000 n 
+0000026273 00000 n 
+0000026431 00000 n 
+0000033619 00000 n 
+0000033777 00000 n 
+0000040031 00000 n 
+0000040189 00000 n 
+0000042800 00000 n 
+0000042958 00000 n 
+trailer
+<< /Size 21 /Root 20 0 R >>
+startxref
+43008
+%%EOF
