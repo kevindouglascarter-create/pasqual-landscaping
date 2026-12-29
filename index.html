@@ -1306,10 +1306,12 @@
         }
       }
 
+      .alz-nav-btn.is-active,
       .alz-nav-btn:active {
         color: var(--nav-gold);
       }
 
+      .alz-nav-btn.is-active .alz-nav-circle,
       .alz-nav-btn:active .alz-nav-circle {
         background: var(--nav-gold);
         border-color: var(--nav-gold);
@@ -1327,7 +1329,7 @@
 
       /* =====================================================================
          UNIFIED TWO-ROW NAVIGATION (ALL 4 PAGES ON DESKTOP, TABLET & MOBILE)
-         Buttons stay black/white at rest and turn yellow ONLY on hover & click.
+         Selected button/pill stays highlighted in yellow until another is chosen.
          ===================================================================== */
       .alz-sbar-desktop {
         display: none !important;
@@ -1425,6 +1427,7 @@
         }
       }
 
+      .alz-mt-pill.is-active,
       .alz-mt-pill:active {
         background: var(--nav-gold);
         border-color: var(--nav-gold);
@@ -1437,34 +1440,30 @@
       }
 
       /* =====================================================================
-         COMPACT WHITE DIRECTORY FOOTER (NO SAFE-AREA BLOAT)
+         COMPACT WHITE DIRECTORY FOOTER (RUBEN PROPORTIONS, NO SAFE-AREA BLOAT)
          ===================================================================== */
       .alz-footer {
         flex: 0 0 auto;
         width: 100%;
         background: var(--footer-bg);
-        padding: 8px 16px 10px;
+        padding: calc(8 * var(--px)) calc(16 * var(--px)) calc(10 * var(--px));
         display: flex;
         align-items: center;
         justify-content: center;
-      }
-
-      html.alz-m .alz-footer {
-        padding: 8px 10px 10px;
       }
 
       .alz-footer-link {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        gap: 8px;
+        gap: calc(8 * var(--px));
         text-decoration: none;
         color: var(--footer-ink);
-        font-family: 'Roboto Condensed', 'Roboto', sans-serif;
+        font-family: 'Roboto Condensed', Arial, sans-serif;
         font-weight: 700;
-        font-size: 30px;
-        line-height: 1.05;
-        letter-spacing: 0.01em;
+        font-size: calc(24 * var(--px));
+        line-height: 1.2;
+        letter-spacing: 0;
         white-space: nowrap;
         transition: opacity 150ms ease;
       }
@@ -1502,7 +1501,7 @@
       }
 
       html.alz-m .alz-footer-link {
-        font-size: clamp(13px, 4.1vw, 17px);
+        font-size: calc(20 * var(--px));
       }
 
       /* =====================================================================
@@ -2581,8 +2580,13 @@
           }
         }
 
-        function syncUnifiedNavStates() {
-          var activePage = !isBackVisible ? 0 : currentSlide + 1;
+        function syncUnifiedNavStates(overridePage) {
+          var activePage =
+            typeof overridePage === 'number'
+              ? overridePage
+              : !isBackVisible
+                ? 0
+                : currentSlide + 1;
 
           mtDotBtns.forEach(function (dot) {
             var dotPage = parseInt(dot.getAttribute('data-mt-page'), 10);
@@ -2649,6 +2653,7 @@
           }
 
           isFlipping = true;
+          syncUnifiedNavStates(showBack ? (typeof targetSlide === 'number' ? targetSlide + 1 : 1) : 0);
           var outDeg = showBack ? 90 : -90;
           var inDeg = showBack ? -90 : 90;
 
