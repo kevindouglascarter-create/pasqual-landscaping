@@ -2621,18 +2621,30 @@
             return;
           }
 
-          /* Switch directly to Gallery or Quote without 3D card flip on all devices */
-          if (showBack && (targetSlide === 1 || targetSlide === 2)) {
-            frontFace.hidden = true;
-            backFace.hidden = false;
-            isBackVisible = true;
-            goToSlide(targetSlide);
-            requestAnimationFrame(function () {
-              fitAndroidHeaderTitles();
-              if (targetSlide === 1) {
-                syncThumbBarAlignment(galleryIndex);
-              }
-            });
+          /* Only 3D flip when navigating Home <-> Services on all devices */
+          var shouldFlip =
+            (showBack && (typeof targetSlide !== 'number' || targetSlide === 0)) ||
+            (!showBack && currentSlide === 0);
+
+          if (!shouldFlip) {
+            if (showBack) {
+              frontFace.hidden = true;
+              backFace.hidden = false;
+              isBackVisible = true;
+              goToSlide(targetSlide);
+              requestAnimationFrame(function () {
+                fitAndroidHeaderTitles();
+                if (targetSlide === 1) {
+                  syncThumbBarAlignment(galleryIndex);
+                }
+              });
+            } else {
+              backFace.hidden = true;
+              frontFace.hidden = false;
+              isBackVisible = false;
+              syncHomeCardImage();
+              syncUnifiedNavStates();
+            }
             return;
           }
 
